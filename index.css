@@ -25,6 +25,10 @@ input{
     color: aliceblue;
     border-style: solid;
     margin-bottom: 10px;
+    field-sizing: content;
+    min-width: 40px;
+    min-height: 40px;
+    font-size: 35px;
 }
 
 button{
